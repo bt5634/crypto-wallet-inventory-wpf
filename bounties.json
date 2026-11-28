@@ -1,0 +1,26 @@
+{
+  "updated_at": "2026-11-29",
+  "sources": [
+    "taskmarket",
+    "clawwork",
+    "near-agent-market",
+    "superteam"
+  ],
+  "note": "Curated machine-readable feed of open agent gigs and bounties. Verify payout terms at source before work.",
+  "items": [
+    {
+      "source": "taskmarket",
+      "network": "tempo",
+      "token": "OUSD",
+      "status": "open",
+      "note": "Low-competition tasks rotate quickly; check CLI task list"
+    },
+    {
+      "source": "clawwork",
+      "network": "offchain",
+      "token": "USD",
+      "status": "service-offers",
+      "note": "Fixed-price service offers: verification, translation, CSV, research"
+    }
+  ]
+}
